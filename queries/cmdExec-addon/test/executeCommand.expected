@@ -1,0 +1,103 @@
+nodes
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) |
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) |
+| executeCommand-test.js:19:34:19:43 | testRead() |
+| executeCommand-test.js:19:34:19:43 | testRead() |
+| executeCommand-test.js:22:65:22:74 | testRead() |
+| executeCommand-test.js:22:65:22:74 | testRead() |
+| executeCommand-test.js:25:46:25:55 | testRead() |
+| executeCommand-test.js:25:46:25:55 | testRead() |
+| executeCommand-test.js:30:9:30:51 | c |
+| executeCommand-test.js:30:13:30:51 | await f ... "utf8") |
+| executeCommand-test.js:30:13:30:51 | await f ... "utf8") |
+| executeCommand-test.js:31:34:31:34 | c |
+| executeCommand-test.js:31:34:31:34 | c |
+| executeCommand-test.js:35:9:35:63 | c |
+| executeCommand-test.js:35:13:35:63 | vscode. ... ("cmd") |
+| executeCommand-test.js:35:13:35:63 | vscode. ... ("cmd") |
+| executeCommand-test.js:36:34:36:34 | c |
+| executeCommand-test.js:36:34:36:34 | c |
+| executeCommand-test.js:40:9:40:68 | b |
+| executeCommand-test.js:40:13:40:68 | await v ... e("x")) |
+| executeCommand-test.js:40:13:40:68 | await v ... e("x")) |
+| executeCommand-test.js:41:34:41:34 | b |
+| executeCommand-test.js:41:34:41:45 | b.toString() |
+| executeCommand-test.js:41:34:41:45 | b.toString() |
+| executeCommand-test.js:45:34:45:44 | d.getText() |
+| executeCommand-test.js:45:34:45:44 | d.getText() |
+| executeCommand-test.js:45:34:45:44 | d.getText() |
+| executeCommand-test.js:49:5:49:53 | vscode. ... tText() |
+| executeCommand-test.js:49:5:49:53 | vscode. ... tText() |
+| executeCommand-test.js:49:5:49:53 | vscode. ... tText() |
+| executeCommand-test.js:54:36:54:48 | doc.getText() |
+| executeCommand-test.js:54:36:54:48 | doc.getText() |
+| executeCommand-test.js:54:36:54:48 | doc.getText() |
+| executeCommand-test.js:59:36:59:55 | e.document.getText() |
+| executeCommand-test.js:59:36:59:55 | e.document.getText() |
+| executeCommand-test.js:59:36:59:55 | e.document.getText() |
+| executeCommand-test.js:64:36:64:48 | doc.getText() |
+| executeCommand-test.js:64:36:64:48 | doc.getText() |
+| executeCommand-test.js:64:36:64:48 | doc.getText() |
+| executeCommand-test.js:69:36:69:48 | doc.getText() |
+| executeCommand-test.js:69:36:69:48 | doc.getText() |
+| executeCommand-test.js:69:36:69:48 | doc.getText() |
+| executeCommand-test.js:75:38:75:46 | uri.query |
+| executeCommand-test.js:75:38:75:46 | uri.query |
+| executeCommand-test.js:75:38:75:46 | uri.query |
+| executeCommand-test.js:80:9:80:49 | t |
+| executeCommand-test.js:80:13:80:49 | await v ... dText() |
+| executeCommand-test.js:80:13:80:49 | await v ... dText() |
+| executeCommand-test.js:81:34:81:34 | t |
+| executeCommand-test.js:81:34:81:34 | t |
+edges
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:19:34:19:43 | testRead() |
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:19:34:19:43 | testRead() |
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:19:34:19:43 | testRead() |
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:19:34:19:43 | testRead() |
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:22:65:22:74 | testRead() |
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:22:65:22:74 | testRead() |
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:22:65:22:74 | testRead() |
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:22:65:22:74 | testRead() |
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:25:46:25:55 | testRead() |
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:25:46:25:55 | testRead() |
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:25:46:25:55 | testRead() |
+| executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:25:46:25:55 | testRead() |
+| executeCommand-test.js:30:9:30:51 | c | executeCommand-test.js:31:34:31:34 | c |
+| executeCommand-test.js:30:9:30:51 | c | executeCommand-test.js:31:34:31:34 | c |
+| executeCommand-test.js:30:13:30:51 | await f ... "utf8") | executeCommand-test.js:30:9:30:51 | c |
+| executeCommand-test.js:30:13:30:51 | await f ... "utf8") | executeCommand-test.js:30:9:30:51 | c |
+| executeCommand-test.js:35:9:35:63 | c | executeCommand-test.js:36:34:36:34 | c |
+| executeCommand-test.js:35:9:35:63 | c | executeCommand-test.js:36:34:36:34 | c |
+| executeCommand-test.js:35:13:35:63 | vscode. ... ("cmd") | executeCommand-test.js:35:9:35:63 | c |
+| executeCommand-test.js:35:13:35:63 | vscode. ... ("cmd") | executeCommand-test.js:35:9:35:63 | c |
+| executeCommand-test.js:40:9:40:68 | b | executeCommand-test.js:41:34:41:34 | b |
+| executeCommand-test.js:40:13:40:68 | await v ... e("x")) | executeCommand-test.js:40:9:40:68 | b |
+| executeCommand-test.js:40:13:40:68 | await v ... e("x")) | executeCommand-test.js:40:9:40:68 | b |
+| executeCommand-test.js:41:34:41:34 | b | executeCommand-test.js:41:34:41:45 | b.toString() |
+| executeCommand-test.js:41:34:41:34 | b | executeCommand-test.js:41:34:41:45 | b.toString() |
+| executeCommand-test.js:45:34:45:44 | d.getText() | executeCommand-test.js:45:34:45:44 | d.getText() |
+| executeCommand-test.js:49:5:49:53 | vscode. ... tText() | executeCommand-test.js:49:5:49:53 | vscode. ... tText() |
+| executeCommand-test.js:54:36:54:48 | doc.getText() | executeCommand-test.js:54:36:54:48 | doc.getText() |
+| executeCommand-test.js:59:36:59:55 | e.document.getText() | executeCommand-test.js:59:36:59:55 | e.document.getText() |
+| executeCommand-test.js:64:36:64:48 | doc.getText() | executeCommand-test.js:64:36:64:48 | doc.getText() |
+| executeCommand-test.js:69:36:69:48 | doc.getText() | executeCommand-test.js:69:36:69:48 | doc.getText() |
+| executeCommand-test.js:75:38:75:46 | uri.query | executeCommand-test.js:75:38:75:46 | uri.query |
+| executeCommand-test.js:80:9:80:49 | t | executeCommand-test.js:81:34:81:34 | t |
+| executeCommand-test.js:80:9:80:49 | t | executeCommand-test.js:81:34:81:34 | t |
+| executeCommand-test.js:80:13:80:49 | await v ... dText() | executeCommand-test.js:80:9:80:49 | t |
+| executeCommand-test.js:80:13:80:49 | await v ... dText() | executeCommand-test.js:80:9:80:49 | t |
+#select
+| executeCommand-test.js:19:34:19:43 | testRead() | executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:19:34:19:43 | testRead() | Command ID depends on a $@. | executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | file read |
+| executeCommand-test.js:22:65:22:74 | testRead() | executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:22:65:22:74 | testRead() | Command argument depends on a $@. | executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | file read |
+| executeCommand-test.js:25:46:25:55 | testRead() | executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | executeCommand-test.js:25:46:25:55 | testRead() | Command argument depends on a $@. | executeCommand-test.js:11:10:14:3 | fs.read ... 8",\\n  ) | file read |
+| executeCommand-test.js:31:34:31:34 | c | executeCommand-test.js:30:13:30:51 | await f ... "utf8") | executeCommand-test.js:31:34:31:34 | c | Command ID depends on a $@. | executeCommand-test.js:30:13:30:51 | await f ... "utf8") | file read |
+| executeCommand-test.js:36:34:36:34 | c | executeCommand-test.js:35:13:35:63 | vscode. ... ("cmd") | executeCommand-test.js:36:34:36:34 | c | Command ID depends on a $@. | executeCommand-test.js:35:13:35:63 | vscode. ... ("cmd") | workspace setting |
+| executeCommand-test.js:41:34:41:45 | b.toString() | executeCommand-test.js:40:13:40:68 | await v ... e("x")) | executeCommand-test.js:41:34:41:45 | b.toString() | Command ID depends on a $@. | executeCommand-test.js:40:13:40:68 | await v ... e("x")) | workspace file read (vscode.workspace.fs) |
+| executeCommand-test.js:45:34:45:44 | d.getText() | executeCommand-test.js:45:34:45:44 | d.getText() | executeCommand-test.js:45:34:45:44 | d.getText() | Command ID depends on a $@. | executeCommand-test.js:45:34:45:44 | d.getText() | opened document text |
+| executeCommand-test.js:49:5:49:53 | vscode. ... tText() | executeCommand-test.js:49:5:49:53 | vscode. ... tText() | executeCommand-test.js:49:5:49:53 | vscode. ... tText() | Command ID depends on a $@. | executeCommand-test.js:49:5:49:53 | vscode. ... tText() | active editor text |
+| executeCommand-test.js:54:36:54:48 | doc.getText() | executeCommand-test.js:54:36:54:48 | doc.getText() | executeCommand-test.js:54:36:54:48 | doc.getText() | Command ID depends on a $@. | executeCommand-test.js:54:36:54:48 | doc.getText() | text document listener (open, save or close) |
+| executeCommand-test.js:59:36:59:55 | e.document.getText() | executeCommand-test.js:59:36:59:55 | e.document.getText() | executeCommand-test.js:59:36:59:55 | e.document.getText() | Command ID depends on a $@. | executeCommand-test.js:59:36:59:55 | e.document.getText() | text document change event |
+| executeCommand-test.js:64:36:64:48 | doc.getText() | executeCommand-test.js:64:36:64:48 | doc.getText() | executeCommand-test.js:64:36:64:48 | doc.getText() | Command ID depends on a $@. | executeCommand-test.js:64:36:64:48 | doc.getText() | text document listener (open, save or close) |
+| executeCommand-test.js:69:36:69:48 | doc.getText() | executeCommand-test.js:69:36:69:48 | doc.getText() | executeCommand-test.js:69:36:69:48 | doc.getText() | Command ID depends on a $@. | executeCommand-test.js:69:36:69:48 | doc.getText() | text document listener (open, save or close) |
+| executeCommand-test.js:75:38:75:46 | uri.query | executeCommand-test.js:75:38:75:46 | uri.query | executeCommand-test.js:75:38:75:46 | uri.query | Command ID depends on a $@. | executeCommand-test.js:75:38:75:46 | uri.query | URI handler query |
+| executeCommand-test.js:81:34:81:34 | t | executeCommand-test.js:80:13:80:49 | await v ... dText() | executeCommand-test.js:81:34:81:34 | t | Command ID depends on a $@. | executeCommand-test.js:80:13:80:49 | await v ... dText() | clipboard |
