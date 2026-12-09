@@ -1,0 +1,20 @@
+| executeCommand-test.js:19:34:19:43 | testRead() | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:22:34:22:62 | "workbe ... s.save" | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:22:65:22:74 | testRead() | Command type: argument executed by vscode.commands.executeCommand |
+| executeCommand-test.js:25:34:25:38 | "x.y" | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:25:41:25:43 | "a" | Command type: argument executed by vscode.commands.executeCommand |
+| executeCommand-test.js:25:46:25:55 | testRead() | Command type: argument executed by vscode.commands.executeCommand |
+| executeCommand-test.js:31:34:31:34 | c | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:36:34:36:34 | c | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:41:34:41:45 | b.toString() | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:45:34:45:44 | d.getText() | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:49:5:49:53 | vscode. ... tText() | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:54:36:54:48 | doc.getText() | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:59:36:59:55 | e.document.getText() | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:64:36:64:48 | doc.getText() | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:69:36:69:48 | doc.getText() | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:75:38:75:46 | uri.query | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:81:34:81:34 | t | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:88:34:88:62 | "workbe ... s.save" | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:92:34:92:46 | "vscode.open" | Command type: ID executed by vscode.commands.executeCommand |
+| executeCommand-test.js:92:49:92:59 | "file:///x" | Command type: argument executed by vscode.commands.executeCommand |
